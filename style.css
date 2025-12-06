@@ -1,0 +1,311 @@
+body {
+    background-color: #f5f5f5;
+    color: #333;
+    margin: 2px;
+    font-family: 'Encode Sans', sans-serif;
+    font-size: 22px;
+}
+.body {
+    text-decoration: none;
+    margin: 85px;
+}
+.fulltopo {
+    width: 1250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.logo {
+    height: 50px;
+    width: auto;
+    margin: 5px;
+}
+.logo img {
+    height: 50px;
+    width: auto;
+}
+.linha0{
+    width: 1250px;
+    height: 1px;
+    background-color: #b8acac;
+    margin: 5px;
+    display: block;
+}
+.cabeca { 
+    width: 1250px;
+    height: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+}
+.g1 {
+    font-weight: bold;
+    color: rgb(252, 7, 7);
+}
+.oglobo {
+    font-weight: bold;
+    color: blue;
+}
+.valor {
+    font-weight: bold;
+    color: rgb(35, 190, 190);
+}
+.ge {
+    font-weight: bold;
+    color: rgb(23, 117, 0);
+}
+.cartola {
+    font-weight: bold;
+    color: rgb(245, 169, 7);
+}
+.globoplay {
+    font-weight: bold;
+    color: rgb(243, 6, 6);
+}
+.dropz {
+    font-weight: bold;
+    color: rgb(248, 10, 248);
+}
+.gshow {
+    font-weight: bold;
+    color: rgb(235, 180, 0);
+}
+.quem {
+    font-weight: bold;
+    color: black;
+}
+.receita {
+    font-weight: bold;
+    color: purple;
+}
+.fullnots { 
+    width: 1250px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.fullnots p {
+    display: block;
+}
+.padraonot{
+    width: 230px;
+    height: 170px;
+    display: block;
+    margin: 10px;  
+}
+.padraonot p {
+    display: block;
+    flex-direction: column;
+    margin: 10px; 
+}
+.linha{
+    width: 650px;
+    height: 1px;
+    background-color: #b8acac;
+    margin: 5px;
+    display: block;
+}
+.linha1{
+    width: 1px;
+    height: 800px;
+    background-color: #b8acac;
+    margin: 5px;
+    display: block;  
+}
+.soma { 
+    width: 650px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+.soma01 {
+    width: 650px;
+    height: 900px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.soma0 img {
+    border-radius: 12px;
+    width: 193px;
+    height: 110px;
+}
+.soma0 {
+     width: 650px;
+    height: 300px;
+    display: flex;
+   justify-content: space-between;
+}
+.soma1 {
+    width: 650px;
+    height: 300px;
+    display: flex;
+    justify-content: space-between;
+}
+.soma23 { 
+    width: 600px;
+    height: 800px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 5px;
+}
+.soma23 img {
+    border-radius: 12px;
+    width: 240px;
+    height: 128px;
+}
+.soma2 {
+    width: 250px;
+    height: 750px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.soma3 { 
+    width: 250px;
+    height: 750px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.primenot {
+    font-size: 52px;
+    font-weight: bold;
+    color: #c4160c;
+    text-decoration: none;
+    display: block;
+    font-weight: 400;
+}
+.primenot:hover {
+    text-decoration: none;
+}
+.secnot {
+    font-size: 18px;
+    color: #303134;
+    font-weight: 700;  
+}
+
+.txtprime {
+    font-size: 18px;
+    font-weight: bold;
+    color: #303134  
+}
+.txtsec {
+    font-size: 15px;
+    color: #303134;
+    font-weight: 400;
+}
+.txtprime:hover {
+    text-decoration: none;
+}
+.sectxt {
+    font-size: 15px;
+    gap: 10px;
+    color: #303134;
+    font-weight: 700;   
+}
+.txt0{
+    color:#c4160c;
+    display : block;
+     font-weight: 400;
+}
+.txt1{
+    color:#1d695980;
+    display: block;
+    font-weight: 700;
+}
+.txt2{
+    color:#ffd000;
+    display: block;
+    font-weight: 400;
+}
+
+@media (max-width: 600px) {
+
+     .body {
+        width: 600px;
+        height: auto;
+        margin: 5px;
+    }
+     .fullnots, .soma, .soma0, .soma1, .soma2, .soma3 {
+        width: 500px;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        margin: auto;
+    }
+    .padraonot {
+        width: 90%;
+        height: auto;
+    }
+    .linha0 {
+        width: 500px;
+        height: 1px;
+        display: block;
+        align-items: center;
+        justify-content: center;
+        margin: auto;
+    }
+    .soma{
+        height: 250px;
+        margin-top: 5px;
+        justify-content: space-between;
+    }
+
+.fulltopo {
+        width: 500px;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin: auto;
+    }
+    .cabeca { 
+        width: 500px;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        text-decoration: none;
+    }
+.valor {
+   display: none;
+}
+
+.cartola {
+   display: none;
+}
+
+.dropz {
+    display: none;
+}
+
+.quem {
+    display: none;
+}
+.receita {
+    display: none;
+} 
+    .soma0 img, .soma23 img {
+        width: 100%;
+        height: auto;
+    }
+    .linha1, .linha {
+        height: 1px;
+        width: 100%;
+    }
+    .soma01, .soma23{
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between; 
+        margin: 5px;
+    }
+}
